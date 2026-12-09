@@ -1,0 +1,33 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.s1 th,.s2 th{
+    border: 1px solid #ccc;
+    padding: 5px;
+}
+.s1 tr td,.s2 tr td{
+    border: 1px solid #ccc;
+    padding: 5px;
+}
+.s1 table ,.s2 table{
+    border-collapse: collapse;
+}
+
+.s1 tr:nth-child(even){
+    background-color: #cccccc83;
+}
+.s2 tr:nth-child(even){
+    background-color: #cccccc83;
+}
+.s1 tr:hover{
+    background-color: white;
+    color: gray;
+}
+.s2 tr:hover{
+    background-color: white;
+    color: gray;
+}
