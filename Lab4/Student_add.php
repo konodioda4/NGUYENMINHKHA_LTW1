@@ -13,22 +13,19 @@ $_POST["gender"]
 if ($studentDAO->insert($student)) {
 // điều hướng
 header("Location: student_index.php");
-exit
-} else {
+exit ;}
+else {
 // Gán lỗi vào biến $message
 $message = "Thêm sinh viên thất bại!";
-}Lập trình web 1- PHP&MySQL – Lab 4
-Tài liệu dành cho sinh viên thực hành | 2026 | Trang 18
+}
 }
 ?>
 <div class="container mt-4">
-<h2>Thêm sinh viên</h2>
-// Hiển thị lỗi nếu có
-<?php if(isset($message)){ ?>
-<div class="alert alert-danger">
+
+<div>
 <?= $message ?>
 </div>
-<?php } ?>
+
 <form method="post">
 <div class="mb-3">
 <label>Mã sinh viên</label>

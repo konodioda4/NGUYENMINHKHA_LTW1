@@ -34,23 +34,24 @@ foreach ($students as $key => $student) {
 <td><?= $student->phone; ?></td>
 <td><?= $student->gender; ?></td>
 <td>
-<a href="href="student_detail.php?id=<?= $student->id; ?> class="btn btn-info btn-sm">
+<a href="Student_detail.php?id=<?= $student->id; ?>" class="btn btn-info btn-sm">
 Chi tiết
 </a>
 
-<a href="# " class="btn btn-warning btn-sm">
+<a href="Student_edit.php?id=<?= $student->id; ?>" class="btn btn-warning btn-sm">
 Sửa
 </a>
-<a href="# " class="btn btn-danger btn-sm">
-Xóa</a>
+<form method="post" action="Student_delete.php" class="d-inline"
+onsubmit="return confirm('Xóa sinh viên này?')">
+<input type="hidden" name="id" value="<?= $student->id; ?>">
+<button type="submit" class="btn btn-danger btn-sm">
+Xóa</button>
+</form>
 </td>
 </tr>
 <?php
 }
 ?>
-<a href="student_detail.php?id=<?= $student->id; ?>"
-class="btn btn-info btn-sm">
-Chi tiết</a>
 </tbody>
 </table>
 </section>
